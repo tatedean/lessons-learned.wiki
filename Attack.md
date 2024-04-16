@@ -4,9 +4,8 @@ Works on Windows 11, default is to disable admin account with no password set, s
 Boot into safemode w/ command prompt
 > regedit
 
-Go to HKLM
-
-Load from Hive
+* Go to HKLM
+* Load from Hive
 Load the SAM file from C:\Windows\System32\config\SAM
 Save as TEMPHIVE
 Go to HKLM\TEMPHIVE\SAM\Domains\Account\Users\000001F4
